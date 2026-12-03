@@ -5,15 +5,15 @@ merged from Steam, GOG, SteamSpy, GameFAQs, Metacritic, IGDB, HowLongToBeat, Wik
 
 Updated nightly at 23:48 UTC.
 
-_Generated 2026-12-02T23:51:33.431Z._
+_Generated 2026-12-03T23:51:04.283Z._
 
 ## Download
 
 | File | Rows | Size |
 |---|---|---|
-| [`steamdb.json`](https://github.com/leinstay/steamdb/releases/latest/download/steamdb.json) | 203,042 | 544.9 MB |
-| [`steamdb.min.json`](https://github.com/leinstay/steamdb/releases/latest/download/steamdb.min.json) | 203,042 | 369.5 MB |
-| [`steamdb.min.json.gz`](https://github.com/leinstay/steamdb/releases/latest/download/steamdb.min.json.gz) | 203,042 | 56.4 MB |
+| [`steamdb.json`](https://github.com/leinstay/steamdb/releases/latest/download/steamdb.json) | 203,313 | 545.6 MB |
+| [`steamdb.min.json`](https://github.com/leinstay/steamdb/releases/latest/download/steamdb.min.json) | 203,313 | 370.0 MB |
+| [`steamdb.min.json.gz`](https://github.com/leinstay/steamdb/releases/latest/download/steamdb.min.json.gz) | 203,313 | 56.5 MB |
 
 Previous dump: see the [releases page](https://github.com/leinstay/steamdb/releases).
 
@@ -24,57 +24,57 @@ Previous dump: see the [releases page](https://github.com/leinstay/steamdb/relea
 
 | Key | Type | Source | Coverage | Description |
 |---|---|---|---|---|
-| `id` | integer | gamegauntlets | 100.0% (203,042) | catalog id, stable across updates |
-| `kind` | string | gamegauntlets | 100.0% (203,042) | 'steam' or 'gog_exclusive' |
-| `name` | string | gamegauntlets | 100.0% (203,042) | game title |
-| `image` | string | gamegauntlets | 100.0% (202,954) | header image URL |
-| `description` | string | gamegauntlets | 99.9% (202,848) | English store description (raw HTML) |
-| `steam_appid` | integer | steam | 98.8% (200,580) | Steam appid |
-| `steam_url` | string | steam | 98.8% (200,580) | Steam store page URL |
-| `gog_id` | integer | gog | 3.5% (7,180) | GOG catalog id |
-| `gog_url` | string | gog | 4.0% (8,179) | GOG store page URL |
-| `release_date` | date (`YYYY-MM-DD`) | gamegauntlets | 71.8% (145,811) | cross-source consensus release date |
-| `release_precision` | string | gamegauntlets | 71.8% (145,811) | day/month/quarter/year/unknown |
-| `early_access_date` | date (`YYYY-MM-DD`) | steam | 6.4% (13,003) | date the game entered Early Access, if it did |
-| `store_release_date` | date (`YYYY-MM-DD`) | gamegauntlets | 69.6% (141,229) | store listing date (may be a re-listing, not the true release date) |
-| `price_usd` | integer | gamegauntlets | 61.0% (123,821) | USD list price, cents |
-| `price_final_usd` | integer | gamegauntlets | 61.0% (123,821) | USD price after discount, cents |
-| `discount_percent` | integer | gamegauntlets | 60.0% (121,870) | discount percent, 0..100 |
-| `platforms` | array of strings | gamegauntlets | 100.0% (203,026) | WIN/MAC/LNX |
-| `developers` | array of strings | gamegauntlets | 99.9% (202,931) | developer names |
-| `publishers` | array of strings | gamegauntlets | 99.8% (202,684) | publisher names |
-| `languages` | array of strings | gamegauntlets | 99.9% (202,792) | interface language names |
-| `voiceovers` | array of strings | gamegauntlets | 43.8% (89,008) | voiceover language names |
-| `categories` | array of strings | gamegauntlets | 100.0% (202,974) | store category tags |
-| `genres` | array of strings | gamegauntlets | 100.0% (202,949) | genre tags |
-| `tags` | array of strings | gamegauntlets | 34.7% (70,488) | community tags |
-| `achievements` | integer | steam | 39.6% (80,417) | achievement count |
-| `steam_reviews_percent` | integer | steam | 61.3% (124,539) | all-time positive review share, 0..100 |
-| `steam_reviews_count` | integer | steam | 62.0% (125,936) | all-time review count |
-| `steam_reviews_label` | string | steam | 40.4% (81,981) | Steam's own label ("Very Positive", ...), null under 10 votes |
-| `steam_recent_percent` | integer | steam | 55.7% (113,166) | last ~30 days positive review share, 0..100 |
-| `steam_recent_count` | integer | steam | 55.7% (113,166) | last ~30 days review count |
-| `steam_recent_label` | string | steam | 5.2% (10,488) | recent-reviews label, null under 10 votes |
-| `steamspy_owners` | integer | steamspy | 46.9% (95,274) | owners estimate, lower bound |
-| `average_playtime_hours` | number | gamegauntlets | 35.6% (72,363) | resolved average playtime, decimal hours |
-| `average_playtime_source` | string | gamegauntlets | 35.6% (72,363) | which source produced average_playtime_hours |
-| `hltb_url` | string | hltb | 25.7% (52,141) | HowLongToBeat page URL |
-| `hltb_main_hours` | number | hltb | 15.0% (30,506) | main story hours, decimal |
-| `hltb_complete_hours` | number | hltb | 100.0% (203,042) | completionist hours, decimal |
-| `gamefaqs_url` | string | gamefaqs | 41.7% (84,747) | GameFAQs product page URL |
-| `gamefaqs_difficulty` | string | gamefaqs | 12.8% (25,966) | GameFAQs difficulty label |
-| `gamefaqs_rating` | number | gamefaqs | 13.8% (28,098) | GameFAQs rating, 0..5 |
-| `metacritic_url` | string | metacritic | 86.0% (174,687) | Metacritic page URL |
-| `metacritic_score` | integer | metacritic | 4.5% (9,118) | critic score, 0..100 |
-| `metacritic_reviews` | integer | metacritic | 4.2% (8,501) | critic review count |
+| `id` | integer | gamegauntlets | 100.0% (203,313) | catalog id, stable across updates |
+| `kind` | string | gamegauntlets | 100.0% (203,313) | 'steam' or 'gog_exclusive' |
+| `name` | string | gamegauntlets | 100.0% (203,313) | game title |
+| `image` | string | gamegauntlets | 100.0% (203,225) | header image URL |
+| `description` | string | gamegauntlets | 99.9% (203,116) | English store description (raw HTML) |
+| `steam_appid` | integer | steam | 98.8% (200,841) | Steam appid |
+| `steam_url` | string | steam | 98.8% (200,841) | Steam store page URL |
+| `gog_id` | integer | gog | 3.5% (7,193) | GOG catalog id |
+| `gog_url` | string | gog | 4.0% (8,192) | GOG store page URL |
+| `release_date` | date (`YYYY-MM-DD`) | gamegauntlets | 71.8% (145,928) | cross-source consensus release date |
+| `release_precision` | string | gamegauntlets | 71.8% (145,928) | day/month/quarter/year/unknown |
+| `early_access_date` | date (`YYYY-MM-DD`) | steam | 6.4% (13,011) | date the game entered Early Access, if it did |
+| `store_release_date` | date (`YYYY-MM-DD`) | gamegauntlets | 69.5% (141,334) | store listing date (may be a re-listing, not the true release date) |
+| `price_usd` | integer | gamegauntlets | 60.9% (123,915) | USD list price, cents |
+| `price_final_usd` | integer | gamegauntlets | 60.9% (123,915) | USD price after discount, cents |
+| `discount_percent` | integer | gamegauntlets | 60.0% (121,964) | discount percent, 0..100 |
+| `platforms` | array of strings | gamegauntlets | 100.0% (203,297) | WIN/MAC/LNX |
+| `developers` | array of strings | gamegauntlets | 99.9% (203,202) | developer names |
+| `publishers` | array of strings | gamegauntlets | 99.8% (202,955) | publisher names |
+| `languages` | array of strings | gamegauntlets | 99.9% (203,058) | interface language names |
+| `voiceovers` | array of strings | gamegauntlets | 43.8% (89,088) | voiceover language names |
+| `categories` | array of strings | gamegauntlets | 100.0% (203,245) | store category tags |
+| `genres` | array of strings | gamegauntlets | 100.0% (203,220) | genre tags |
+| `tags` | array of strings | gamegauntlets | 34.7% (70,500) | community tags |
+| `achievements` | integer | steam | 39.6% (80,489) | achievement count |
+| `steam_reviews_percent` | integer | steam | 61.3% (124,578) | all-time positive review share, 0..100 |
+| `steam_reviews_count` | integer | steam | 62.0% (125,973) | all-time review count |
+| `steam_reviews_label` | string | steam | 40.3% (82,003) | Steam's own label ("Very Positive", ...), null under 10 votes |
+| `steam_recent_percent` | integer | steam | 55.7% (113,257) | last ~30 days positive review share, 0..100 |
+| `steam_recent_count` | integer | steam | 55.7% (113,257) | last ~30 days review count |
+| `steam_recent_label` | string | steam | 5.2% (10,510) | recent-reviews label, null under 10 votes |
+| `steamspy_owners` | integer | steamspy | 46.9% (95,334) | owners estimate, lower bound |
+| `average_playtime_hours` | number | gamegauntlets | 35.6% (72,399) | resolved average playtime, decimal hours |
+| `average_playtime_source` | string | gamegauntlets | 35.6% (72,399) | which source produced average_playtime_hours |
+| `hltb_url` | string | hltb | 25.8% (52,475) | HowLongToBeat page URL |
+| `hltb_main_hours` | number | hltb | 15.1% (30,616) | main story hours, decimal |
+| `hltb_complete_hours` | number | hltb | 100.0% (203,313) | completionist hours, decimal |
+| `gamefaqs_url` | string | gamefaqs | 41.7% (84,870) | GameFAQs product page URL |
+| `gamefaqs_difficulty` | string | gamefaqs | 12.8% (26,108) | GameFAQs difficulty label |
+| `gamefaqs_rating` | number | gamefaqs | 13.9% (28,240) | GameFAQs rating, 0..5 |
+| `metacritic_url` | string | metacritic | 86.0% (174,772) | Metacritic page URL |
+| `metacritic_score` | integer | metacritic | 4.5% (9,119) | critic score, 0..100 |
+| `metacritic_reviews` | integer | metacritic | 4.2% (8,502) | critic review count |
 | `metacritic_user_score` | integer | metacritic | 6.2% (12,558) | user score, 0..100 |
-| `igdb_url` | string | igdb | 58.4% (118,547) | IGDB page URL |
+| `igdb_url` | string | igdb | 58.3% (118,550) | IGDB page URL |
 | `igdb_score` | integer | igdb | 3.8% (7,801) | IGDB critic score, 0..100 |
-| `igdb_user_score` | integer | igdb | 9.3% (18,817) | IGDB user score, 0..100 |
+| `igdb_user_score` | integer | igdb | 9.3% (18,816) | IGDB user score, 0..100 |
 | `gamerankings_score` | integer | gamerankings | 3.2% (6,483) | critic score, 0..100 |
-| `gg_score` | integer | gamegauntlets | 100.0% (203,042) | Game Gauntlets' own composite score |
-| `gg_points` | integer | gamegauntlets | 100.0% (203,042) | Game Gauntlets priority score (wheel weighting) |
-| `updated_at` | datetime (ISO 8601) | gamegauntlets | 100.0% (203,042) | last time this row changed |
+| `gg_score` | integer | gamegauntlets | 100.0% (203,313) | Game Gauntlets' own composite score |
+| `gg_points` | integer | gamegauntlets | 100.0% (203,313) | Game Gauntlets priority score (wheel weighting) |
+| `updated_at` | datetime (ISO 8601) | gamegauntlets | 100.0% (203,313) | last time this row changed |
 
 ## Example
 
@@ -171,13 +171,13 @@ Previous dump: see the [releases page](https://github.com/leinstay/steamdb/relea
   ],
   "achievements": null,
   "steam_reviews_percent": 97,
-  "steam_reviews_count": 171237,
+  "steam_reviews_count": 171248,
   "steam_reviews_label": "Overwhelmingly Positive",
   "steam_recent_percent": 96,
   "steam_recent_count": 650,
   "steam_recent_label": "Overwhelmingly Positive",
   "steamspy_owners": 15000000,
-  "average_playtime_hours": 2.7,
+  "average_playtime_hours": 3.3,
   "average_playtime_source": "steamspy",
   "hltb_url": "https://howlongtobeat.com/game/1953",
   "hltb_main_hours": 25.4,
@@ -195,7 +195,7 @@ Previous dump: see the [releases page](https://github.com/leinstay/steamdb/relea
   "gamerankings_score": 89,
   "gg_score": 81,
   "gg_points": 223,
-  "updated_at": "2026-12-02T03:00:06Z"
+  "updated_at": "2026-12-03T03:00:06Z"
 }
 ```
 
